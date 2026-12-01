@@ -44,11 +44,11 @@ There are currently no test or lint scripts. A successful build does not substit
 
 ## Independent deployment on Vercel
 
-The owner approved publication after removal of the phone number and completion of verification. GitHub publication and Vercel deployment are in progress.
+The owner approved publication after removal of the phone number and completion of verification. The public GitHub repository is published. Vercel deployment is pending account authentication.
 
-Proposed repository: https://github.com/abdussami090/abdus-sami-portfolio
+Repository: https://github.com/abdussami090/abdus-sami-portfolio
 
-Create the repository in the owner's GitHub account, commit to main and push without overwriting remote history. Import that repository in the owner's Vercel account with:
+The main branch is published without overwriting existing history. Import the repository in the owner's Vercel account with:
 
 | Setting | Value |
 | --- | --- |
@@ -91,4 +91,5 @@ node_modules/, dist/, temporary inspection files, .vercel/, .env files and logs 
 - Browser resume download: verified; downloaded PDF SHA-256 matches public and built copies
 - Desktop, tablet (768px) and mobile (390-400px) layouts visually checked in Edge; no visible horizontal overflow; exhaustive cross-browser testing not performed
 - GitHub browser identity and existing Git Credential Manager account verified as abdussami090; repository-only private no-reply identity configured
-- Initial commit, push and Vercel deployment: pending
+- Initial commit pushed to GitHub; remote main verified to match local HEAD
+- Vercel deployment: pending account authentication
