@@ -18,4 +18,4 @@ GitHub Settings > Emails confirmed the authenticated account abdussami090 and it
 
 Temporary tools, review images, node_modules, dist, .vercel, environment files and logs are ignored and must not be staged. The production output contains the application assets, favicon and phone-free public PDF.
 
-See README.md for deployment settings and verification status. The public GitHub repository has been created and the reviewed commit pushed. Vercel deployment remains pending account authentication.
+See README.md for deployment settings and verification status. The public GitHub repository has been created and the reviewed commit pushed. The approved portfolio is deployed at https://abdus-sami-portfolio-one.vercel.app. The public resume hash matches the reviewed phone-free source.

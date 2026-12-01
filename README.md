@@ -44,11 +44,13 @@ There are currently no test or lint scripts. A successful build does not substit
 
 ## Independent deployment on Vercel
 
-The owner approved publication after removal of the phone number and completion of verification. The public GitHub repository is published. Vercel deployment is pending account authentication.
+Live portfolio: https://abdus-sami-portfolio-one.vercel.app
+
+Deployed through the owner's Vercel account and connected to the GitHub repository below.
 
 Repository: https://github.com/abdussami090/abdus-sami-portfolio
 
-The main branch is published without overwriting existing history. Import the repository in the owner's Vercel account with:
+The main branch is connected as the production branch. Deployment settings:
 
 | Setting | Value |
 | --- | --- |
@@ -58,7 +60,7 @@ The main branch is published without overwriting existing history. Import the re
 | Output directory | dist |
 | Environment variables | None |
 
-The site uses same-page anchors and has no client-side route paths requiring rewrite rules. Verify the deployed homepage, anchor refreshes, responsive layout, project links and resume before sharing it. Add the actual portfolio URL here only after deployment is verified.
+The site uses same-page anchors and has no client-side route paths requiring rewrite rules. vercel.json records the Vite build settings. .vercelignore excludes temporary tools, environment files, source Git metadata and the resume generator from CLI uploads.
 
 ## Content and links
 
@@ -92,4 +94,8 @@ node_modules/, dist/, temporary inspection files, .vercel/, .env files and logs 
 - Desktop, tablet (768px) and mobile (390-400px) layouts visually checked in Edge; no visible horizontal overflow; exhaustive cross-browser testing not performed
 - GitHub browser identity and existing Git Credential Manager account verified as abdussami090; repository-only private no-reply identity configured
 - Initial commit pushed to GitHub; remote main verified to match local HEAD
-- Vercel deployment: pending account authentication
+- Vercel production deployment: Ready; remote npm run build passed
+- Live unauthenticated HTTP: homepage, favicon and PDF return 200; PDF SHA-256 matches the reviewed source
+- Live JS and CSS match the locally browser-tested production build; anchor refresh URLs load
+- Live project link checks: PlacementPilot and Quote Recommender return 200; the two access-restricted repositories return 404 through the unauthenticated GitHub API
+- Post-deployment visual browser retest could not be completed because native browser controls reported unavailable geometry and user-input conflicts. Responsive and interactive browser checks above were performed locally.
