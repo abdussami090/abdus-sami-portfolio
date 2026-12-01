@@ -1,0 +1,9 @@
+tmp/
+node_modules/
+dist/
+.git/
+.env
+.env.*
+*.log
+scripts/
+PUBLICATION_REVIEW.md
