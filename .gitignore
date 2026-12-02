@@ -8,5 +8,17 @@ dist/
 tmp/
 .vercel/
 
+# Local caches, Python tooling and editor/OS artifacts
+.npm-cache/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+Thumbs.db
+Desktop.ini
+*.pem
+*.key
+
 .vercel
 .env*

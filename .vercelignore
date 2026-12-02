@@ -7,3 +7,7 @@ dist/
 *.log
 scripts/
 PUBLICATION_REVIEW.md
+docs/
+.npm-cache/
+__pycache__/
+.venv/
